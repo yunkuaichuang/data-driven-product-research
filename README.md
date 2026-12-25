@@ -18,3 +18,7 @@ The full method is in [SKILL.md](SKILL.md).
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=data-driven-product-research).
